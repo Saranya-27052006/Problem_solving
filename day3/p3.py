@@ -1,16 +1,16 @@
-def designerPdfViewer(h, word):
+def angryProfessor(k, a):
     # Write your code here
-    length = len(word)
-    breadth = 0
-    for i in range(0,len(word)):
-        ch = word[i]
-        index = ord(ch) - ord('a')
-        if(h[index] > breadth):
-            breadth = h[index]
-    return length * breadth
+    nc = 0
+    for i in range(0,len(a)):
+        if(a[i] < 0 or a[i] == 0):
+            nc = nc + 1
+    
+    
+    if(nc >= k):
+        return "NO"
+    else:
+        return "YES" 
 
 
-h = [1 ,3, 1, 3, 1, 4, 1, 3, 2,5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5 ,5, 5]
-word = "torn"
 
-print(designerPdfViewer(h,word))
+print(angryProfessor(3,[-1,-3,4,2]))    
